@@ -1,321 +1,237 @@
-<!-- HEADER -->
+<div align="center">
 
-<h1 align="center">Hi, I'm Dada Kingsley Oluwasanmi 👋</h1>
+# DADA KINGSLEY OLUWASANMI
 
-<h3 align="center">Full-Stack Software Developer · React · Next.js · Node.js · C# / .NET</h3>
+### Full-Stack Software Developer & Backend Engineer
 
-<p align="center">
-Building modern web applications, scalable backend systems, and polished digital experiences.
-</p>
+**React · Next.js · TypeScript · Node.js · C# · ASP.NET Core · PostgreSQL**
 
-<p align="center">
-<a href="mailto:kingsleydada159@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/dada-kingsley-a0858637a">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/King-web-cell-05">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</p>
+*Building intuitive interfaces, reliable APIs, and scalable digital products — from concept to deployment.*
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=King-web-cell-05&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-BAF56A?style=for-the-badge&logo=vercel&logoColor=111111)](https://kingsleydada-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dada-kingsley-a0858637a)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kingsleydada159@gmail.com)
+[![X](https://img.shields.io/badge/X-@codekingz05-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/codekingz05)
+
+![Profile views](https://komarev.com/ghpvc/?username=King-web-cell-05&label=PROFILE%20VIEWS&color=80b65d&style=flat-square)
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Full-Stack Software Developer** focused on building reliable, scalable, and user-centered applications.
+I'm **Dada Kingsley Oluwasanmi**, a full-stack software developer passionate about engineering applications that are useful, maintainable, and visually refined.
 
-My work spans modern frontend development, backend engineering, API design, database-driven applications, and responsive UI/UX.
+I work across the software development lifecycle: translating ideas into interfaces, designing backend APIs, modeling databases, implementing authentication and business logic, and deploying applications to production.
 
-* 💻 Full-stack development with **JavaScript, TypeScript, React, Next.js, Node.js, and C# / .NET**
-* 🎨 Building responsive and polished interfaces with **Tailwind CSS and modern UI patterns**
-* ⚙️ Developing backend services and REST APIs with **Node.js and ASP.NET Core**
-* 🗄️ Working with relational databases, Entity Framework Core, and SQL Server
-* 🧩 Interested in **software architecture, system design, APIs, and scalable applications**
-* 🚀 Experienced with deploying modern applications using **Vercel and Netlify**
-* 🌱 Continuously improving my skills in **backend engineering, .NET, TypeScript, and system design**
-* 🤝 Open to collaborating on meaningful software projects and development opportunities
+- **Frontend:** React, Next.js, TypeScript, responsive UI, and thoughtful user experience.
+- **Backend:** C#, ASP.NET Core, Node.js, REST APIs, authentication, and authorization.
+- **Data:** PostgreSQL, SQL Server, Entity Framework Core, and relational modeling.
+- **Delivery:** Git/GitHub, Vercel, Render, Netlify, and cloud-hosted databases.
+- **Interests:** System design, simulation engines, developer experience, performance, and software architecture.
+
+> **My approach:** Build interfaces people enjoy using and systems developers can confidently maintain.
 
 ---
 
-## 🛠️ Tech Stack
+## 🧰 Technology Toolbox
 
 ### Languages
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge\&logo=csharp\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
-### Frontend
+### Frontend & UI
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-764ABC?style=for-the-badge\&logo=redux\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge\&logo=framer\&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-### Backend & APIs
+### Backend, APIs & Databases
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-2367A8?style=for-the-badge)
+![Entity Framework Core](https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-### Databases & Development Tools
+### Tools & Deployment
 
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge\&logo=visualstudio\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)
-
-### Deployment
-
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge\&logo=netlify\&logoColor=white)
-
----
-
-# 🚀 Selected Projects
-
-## 💼 Employee Management System
-
-A modern and responsive **Employee Management System (EMS)** designed to streamline workforce administration and everyday HR operations.
-
-The application provides separate experiences for **Administrators and Employees**, with a dashboard-driven interface designed around real-world business workflows.
-
-### Key Features
-
-* 👥 Employee management and workforce administration
-* 📊 Role-based admin and employee dashboards
-* 🕒 Attendance tracking
-* 🏖️ Leave and time-off management
-* 💰 Payroll and payslip management
-* 👤 Employee profile management
-* 🔐 Separate authentication portals for administrators and employees
-* 🖨️ Printable payslip views
-* ⚙️ Account and system settings
-* 📱 Responsive interface for desktop and mobile devices
-* 🔔 User feedback and loading states
-
-### Tech Stack
-
-**React · Vite · Tailwind CSS · React Router · JavaScript · Lucide Icons**
-
-🔗 **Repository:**
-https://github.com/King-web-cell-05/fullstack-ems
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
 ---
 
-## 🪑 House of 2Talk — Service & Entertainment Platform
+## 🚀 Featured Projects
 
-A modern digital platform built for a barbing and entertainment brand, combining service booking with entertainment and event-related offerings.
+### ⚽ FootballSim — Football Competition Management & Simulation
 
-### Highlights
+**Full-stack application · Next.js 16 · React · TypeScript · ASP.NET Core 10 · PostgreSQL**
 
-* 📅 Service booking and scheduling
-* 💈 Barbing service management
-* 🎤 Entertainment and comedy services
-* 🎉 Event planning and content creation services
-* 📱 WhatsApp-based customer communication
-* 📱 Responsive mobile-first interface
-* ⚡ Modern interactive UI
+A deployed football competition platform that brings together tournament management, backend simulation, standings, and account-based administration.
 
-🔗 **Live:**
-https://house-of-2talk-entertainment.vercel.app/
+**What I've built:**
+- Competition creation and user-owned competition management.
+- Team participation and fixture generation.
+- Match simulation and league standings calculations.
+- JWT authentication, email verification, and secure HttpOnly browser sessions.
+- Role-protected administrative dashboard and user-management APIs.
+- PostgreSQL persistence with Entity Framework Core and Supabase.
+- Responsive frontend, branded loading states, and PWA configuration.
 
----
+**Architecture:** Next.js frontend on Vercel → ASP.NET Core API on Render → Supabase PostgreSQL.
 
-## 🌐 BrandLift Technologies — Digital Agency Website
+**Engineering focus:** Scheduling logic, API architecture, authorization, production deployment, and reliable handling of slow backend startup.
 
-A professional agency website designed to present digital services, projects, and business solutions through a modern responsive interface.
+**Status:** Deployed and actively developed; advanced Champions League-style scheduling continues to be refined.
 
-### Highlights
-
-* Modern agency-focused UI
-* Responsive design across devices
-* Reusable React components
-* Interactive sections and animations
-* Business-focused user experience
-* Production deployment
-
-🔗 **Live:**
-https://brandlift-technologies.vercel.app/
+**[🌐 Live FootballSim](https://king-footballsimulator.vercel.app)** · [GitHub profile / project repositories](https://github.com/King-web-cell-05?tab=repositories)
 
 ---
 
-## 🏠 RealEstate — Property Discovery Platform
+### 💼 Employee Management System (EMS)
 
-A responsive real estate platform designed to make property discovery and browsing simple and intuitive.
+**React · Vite · Tailwind CSS · React Router · JavaScript**
 
-### Highlights
+A dashboard-driven employee management platform designed around practical HR workflows and separate administrator and employee experiences.
 
-* 🏘️ Property listings
-* 🔎 Property discovery interface
-* 📄 Detailed property views
-* 📱 Responsive layouts
-* 🧩 Reusable UI components
-* ⚡ Clean navigation and user experience
+**Highlights:** Employee administration, attendance tracking, leave requests, payroll and payslip views, employee profiles, role-specific interfaces, settings, and responsive layouts.
 
-🔗 **Live:**
-https://realestate-alpha-eight.vercel.app/
+**[📂 Repository](https://github.com/King-web-cell-05/fullstack-ems)**
 
 ---
 
-## ⚽ FootballSim — Football Competition Simulation Platform
+### 💈 House of 2Talk — Grooming, Services & Entertainment
 
-A full-stack football competition management and simulation concept built around a custom football engine.
+A branded website combining grooming services with entertainment, events, and content offerings.
 
-The project explores how competition rules, fixtures, standings, match simulation, and tournament management can be represented through a backend API and modern web interface.
+**Highlights:** Service discovery, appointment booking, responsive user journeys, WhatsApp-based communication, interactive sections, and a cohesive visual identity.
 
-### Planned / Core Features
-
-* 🏆 Competition management
-* 📅 Fixture generation
-* ⚽ Match simulation
-* 📊 League standings
-* 👥 Team management
-* 🎯 Competition and tournament rules
-* 🔌 REST API architecture
-* 🖥️ Planned Next.js management interface
-
-### Backend
-
-**C# · ASP.NET Core · Entity Framework Core · SQL Server**
+**[🌐 Live Website](https://house-of-2talk-entertainment.vercel.app/)**
 
 ---
 
-## 🏫 YCT Connect+ — Academic Management Platform
+### 🌐 BrandLift Technologies — Digital Agency Website
 
-A platform concept designed to improve communication and academic coordination for students.
+A professional agency presence designed to communicate services and showcase digital solutions.
 
-The system focuses on academic resources, timetable updates, and student-facing services.
+**Highlights:** Responsive page design, reusable components, animation, service presentation, and clear conversion-focused navigation.
 
-### Highlights
-
-* 📅 Timetable management
-* 📚 Academic notes and resources
-* 👨‍🎓 Student-focused interface
-* 🔐 Authentication architecture
-* 🗄️ SQL Server database integration
-* 🔌 ASP.NET Core backend API
-
-**Tech:** React · Next.js · ASP.NET Core · Entity Framework Core · SQL Server
+**[🌐 Live Website](https://brandlift-technologies.vercel.app/)**
 
 ---
 
-## ♟️ Chess Game — C# WPF Desktop Application
+### 🏠 RealEstate — Property Discovery Interface
 
-A desktop chess application developed using **C# and Windows Presentation Foundation (WPF)**.
+A responsive property-browsing experience with listing views and a clean discovery interface.
 
-### Highlights
+**Highlights:** Property presentation, detailed property views, intuitive navigation, and reusable frontend components.
 
-* ♟️ Interactive chess board
-* 🧠 Object-oriented game architecture
-* 🎯 Board and game-state management
-* 📐 Chess rule implementation
-* 🖥️ Desktop UI built with WPF
-
-**Tech:** C# · .NET · WPF
+**[🌐 Live Website](https://realestate-alpha-eight.vercel.app/)**
 
 ---
 
-## 🌐 Developer Portfolio
+### 🏫 YCT Connect+ — Student Platform
 
-My personal developer portfolio showcasing my software development, UI/UX, and creative work.
+**Next.js · React · ASP.NET Core · Entity Framework Core · SQL Server**
 
-### Highlights
+An academic platform project exploring student-centered digital services and authenticated access.
 
-* Modern responsive design
-* Smooth page transitions and animations
-* Project showcase
-* Skills and experience sections
-* Contact section
-* Mobile-first responsive layout
-* Built with reusable components
-
-🔗 **Live:**
-https://kingsleydada-portfolio.vercel.app/
+**Highlights:** Student registration and login architecture, institution-specific email validation, academic information workflows, and database-backed API development.
 
 ---
 
-# 📊 GitHub Analytics
+### ♟️ Chess Game — Desktop Application
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=King-web-cell-05&show_icons=true&theme=radical&hide_border=true" height="170"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=King-web-cell-05&layout=compact&theme=radical&hide_border=true" height="170"/>
-</p>
+**C# · .NET · Windows Presentation Foundation (WPF)**
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=King-web-cell-05&theme=radical&hide_border=true" height="170"/>
-</p>
+A desktop chess application exploring object-oriented game design, board state, move handling, and a native Windows interface.
 
 ---
 
-# 🏆 GitHub Achievements
+### 🌐 Personal Developer Portfolio
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=King-web-cell-05&theme=radical&no-frame=true&row=1&column=6"/>
-</p>
+My personal portfolio bringing together selected work, technical skills, experience, and contact information in a responsive interface.
+
+**[🌐 View Portfolio](https://kingsleydada-portfolio.vercel.app/)**
 
 ---
 
-# 📌 Currently Focused On
+## 🧠 Engineering Focus
 
-```text
-Full-Stack Development
-        ↓
-React / Next.js
-        ↓
-Node.js + ASP.NET Core
-        ↓
-REST APIs & Databases
-        ↓
-System Design & Architecture
-        ↓
-Production-Ready Applications
+My development work combines three disciplines:
+
+| Discipline | What I Focus On |
+|---|---|
+| **Frontend engineering** | Component architecture, responsive design, accessibility, and interaction quality |
+| **Backend engineering** | REST APIs, authentication, domain logic, validation, and maintainability |
+| **Data & deployment** | Relational databases, migrations, environment configuration, and cloud hosting |
+
+### How I approach a project
+
+```mermaid
+flowchart LR
+  A[Understand the problem] --> B[Design the experience]
+  B --> C[Model the data]
+  C --> D[Build the API]
+  D --> E[Connect the frontend]
+  E --> F[Test and deploy]
+  F --> G[Monitor and improve]
 ```
 
-I'm currently deepening my knowledge of:
+### Areas I'm actively developing
 
-* Advanced **C# and ASP.NET Core**
-* **TypeScript**
-* REST API architecture
-* Entity Framework Core
-* SQL Server
-* Authentication & authorization
-* System design
-* Scalable backend architecture
-* Production deployment
+- Advanced ASP.NET Core and C# backend patterns.
+- TypeScript and scalable Next.js application architecture.
+- PostgreSQL query design and Entity Framework Core.
+- API security, authorization, and session management.
+- Scheduling algorithms and simulation engines.
+- Testing, observability, and production reliability.
 
 ---
 
-# 🤝 Let's Connect
+## 📊 GitHub Activity
 
-<p align="center">
+<div align="center">
 
-<a href="mailto:kingsleydada159@gmail.com">
-<img src="https://img.shields.io/badge/Email-kingsleydada159%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<img src="https://github-readme-stats.vercel.app/api?username=King-web-cell-05&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub profile statistics" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=King-web-cell-05&layout=compact&theme=github_dark&hide_border=true" alt="Most-used public repository languages" height="165" />
 
-<a href="https://www.linkedin.com/in/dada-kingsley-a0858637a">
-<img src="https://img.shields.io/badge/LinkedIn-Dada%20Kingsley-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<img src="https://streak-stats.demolab.com?user=King-web-cell-05&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 
-<a href="https://github.com/King-web-cell-05">
-<img src="https://img.shields.io/badge/GitHub-King--web--cell--05-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+</div>
 
-</p>
+> GitHub widgets are provided by third-party services and may occasionally be unavailable. Language statistics reflect public repository data, not a complete measure of expertise.
 
-<p align="center">
-⚡ Building software, solving problems, and continuously improving.
-</p>
+---
+
+## 🤝 Let's Connect
+
+I'm interested in collaborating on meaningful projects involving modern web applications, backend systems, and developer-focused products.
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-BAF56A?style=for-the-badge&logo=vercel&logoColor=111111)](https://kingsleydada-portfolio.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kingsleydada159@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dada-kingsley-a0858637a)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/King-web-cell-05)
+
+**DADA KINGSLEY OLUWASANMI**
+
+*Design thoughtfully. Engineer reliably. Keep improving.*
+
+</div>
