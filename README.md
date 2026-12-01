@@ -4,7 +4,7 @@
 
 ### Full-Stack Software Developer & Backend Engineer
 
-**React · Next.js · TypeScript · Node.js · C# · ASP.NET Core · PostgreSQL**
+**React · Next.js · TypeScript · C# · ASP.NET Core · PostgreSQL**
 
 *Building intuitive interfaces, reliable APIs, and scalable digital products — from concept to deployment.*
 
@@ -26,7 +26,7 @@ I'm **Dada Kingsley Oluwasanmi**, a full-stack software developer passionate abo
 I work across the software development lifecycle: translating ideas into interfaces, designing backend APIs, modeling databases, implementing authentication and business logic, and deploying applications to production.
 
 - **Frontend:** React, Next.js, TypeScript, responsive UI, and thoughtful user experience.
-- **Backend:** C#, ASP.NET Core, Node.js, REST APIs, authentication, and authorization.
+- **Backend:** C#, ASP.NET Core,  REST APIs, authentication, and authorization.
 - **Data:** PostgreSQL, SQL Server, Entity Framework Core, and relational modeling.
 - **Delivery:** Git/GitHub, Vercel, Render, Netlify, and cloud-hosted databases.
 - **Interests:** System design, simulation engines, developer experience, performance, and software architecture.
@@ -56,7 +56,7 @@ I work across the software development lifecycle: translating ideas into interfa
 
 ### Backend, APIs & Databases
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-2367A8?style=for-the-badge)
 ![Entity Framework Core](https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
