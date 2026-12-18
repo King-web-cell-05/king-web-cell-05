@@ -175,6 +175,29 @@ A deployed platform for running competitions: creating tournaments, generating f
 
 ---
 
+### Summy Web: electronics storefront and admin dashboard
+
+**Next.js 15 · React 19 · TypeScript (strict) · TanStack Query and Table · React Hook Form + Zod · Zustand · Recharts**
+
+The customer shop and staff dashboard for Summy Solution & Technology Ventures, a Nigerian electronics and appliances retailer. I built the web app on top of an existing ASP.NET Core 10 API.
+
+| Customer shop | Staff dashboard |
+|---|---|
+| Product pages, cart, checkout and account area | 22 pages for orders, payments, refunds, products, inventory, media and team |
+| Guest cart in the browser, merged into the account at sign-in | Roles and permissions, store settings, email logs and audit logs |
+| Flutterwave payments, always confirmed by the server before an order counts as paid | Sales, customer, product and payment analytics charts |
+| Email verification and password reset | Dark mode, without changing the shop's look |
+
+- **One API client:** it unwraps the API's standard answer format, shows field errors on the right inputs, and renews expired sign-ins with a single shared request even when many queries fail at once.
+- **Tables that scale:** one shared table with paging, sorting and search done on the server, plus bulk actions and CSV export.
+- **Admin edits reach the shop:** changes refresh both the browser's data and the pages the server already built, so prices, stock, photos and SEO tags stay current.
+- **Honest about gaps:** where the API had no endpoint, such as a customer list, the dashboard uses real order data and says so on screen instead of inventing rows.
+- **Checked:** strict type checks, a clean production build of all 39 routes, no lint errors and no known security issues in its packages.
+
+**Status:** built and in final checks before launch, while the last data formats are confirmed with the API team.
+
+---
+
 ### Employee Management System
 
 **React · Vite · Tailwind CSS · React Router**
@@ -217,6 +240,8 @@ A dashboard for everyday HR work, with separate views for administrators and emp
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
