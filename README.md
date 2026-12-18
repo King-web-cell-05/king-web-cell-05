@@ -1,12 +1,12 @@
 <div align="center">
 
-# DADA KINGSLEY OLUWASANMI
+# Dada Kingsley Oluwasanmi
 
-### Full-Stack Software Developer & Backend Engineer
+### Full-Stack Software Developer · Backend Engineer
 
 **React · Next.js · TypeScript · C# · ASP.NET Core · PostgreSQL**
 
-*Building intuitive interfaces, reliable APIs, and scalable digital products — from concept to deployment.*
+*I build clear interfaces, secure APIs and dependable products, from the first idea to production.*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-BAF56A?style=for-the-badge&logo=vercel&logoColor=111111)](https://kingsleydada-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dada-kingsley-a0858637a)
@@ -15,222 +15,285 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=King-web-cell-05&label=PROFILE%20VIEWS&color=80b65d&style=flat-square)
 
+[About](#about) · [Flagship project](#flagship-project-fove-road-sense) · [Projects](#more-projects) · [Toolbox](#toolbox) · [Approach](#how-i-work) · [Contact](#lets-build-something)
+
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-I'm **Dada Kingsley Oluwasanmi**, a full-stack software developer passionate about engineering applications that are useful, maintainable, and visually refined.
+I'm **Dada Kingsley Oluwasanmi**, a full-stack developer who cares about software that is useful, secure and easy to maintain.
 
-I work across the software development lifecycle: translating ideas into interfaces, designing backend APIs, modeling databases, implementing authentication and business logic, and deploying applications to production.
+I work across the whole lifecycle. I turn ideas into interfaces, design APIs, model databases, build authentication and business rules, write automated tests and deploy to production.
 
-- **Frontend:** React, Next.js, TypeScript, responsive UI, and thoughtful user experience.
-- **Backend:** C#, ASP.NET Core,  REST APIs, authentication, and authorization.
-- **Data:** PostgreSQL, SQL Server, Entity Framework Core, and relational modeling.
-- **Delivery:** Git/GitHub, Vercel, Render, Netlify, and cloud-hosted databases.
-- **Interests:** System design, simulation engines, developer experience, performance, and software architecture.
+| | |
+|---|---|
+| **Frontend** | React, Next.js, TypeScript, Tailwind CSS, responsive and accessible interfaces, installable web apps |
+| **Backend** | C#, ASP.NET Core, REST APIs, authentication, authorization, background jobs |
+| **Data** | PostgreSQL, SQL Server, Entity Framework Core, migrations, relational modelling |
+| **Delivery** | Git and GitHub, Docker, Vercel, Render, Netlify, Supabase |
+| **Interests** | System design, maps and location, simulation engines, security, performance |
 
-> **My approach:** Build interfaces people enjoy using and systems developers can confidently maintain.
+> **My approach:** build interfaces people enjoy using, and systems other developers can trust.
 
 ---
 
-## 🧰 Technology Toolbox
+## Flagship project: FOVE Road Sense
 
-### Languages
+<div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**A live road hazard map and trip planner for Nigeria**
+
+[![Live app](https://img.shields.io/badge/Live_app-foveroadsense.vercel.app-174C35?style=for-the-badge&logo=vercel&logoColor=B7F56A)](https://foveroadsense.vercel.app)
+[![Website code](https://img.shields.io/badge/Website-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/King-web-cell-05/fove-frontend)
+[![API code](https://img.shields.io/badge/API-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/King-web-cell-05/fove-backend)
+
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/EF_Core_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PWA](https://img.shields.io/badge/Installable_app-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
+
+</div>
+
+Drivers report potholes, flooding, cracks and obstructions with a photo and an exact location. Before a trip, FOVE shows the route, the travel time, reported hazards on the way and the weather. During the trip it gives spoken warnings as you get close to a hazard. A review team checks every report, so the map always shows the difference between **reported**, **verified** and **resolved** hazards.
+
+### What it does
+
+| For drivers | For the review team |
+|---|---|
+| Live hazard map with filters by type, severity and stage | Review queue for new reports |
+| Trip planner for car, bus, motorbike, bicycle and walking | Reviews that move a report from submitted to verified or resolved |
+| Hazards and weather along the route and at the destination | User list with verified and unverified accounts |
+| Turn-by-turn guidance with spoken hazard warnings | Suspending and restoring accounts |
+| Hazard reports with photos, place search and GPS | Status emails to the person who reported |
+| "Still there?" confirmations from other drivers | Admins can only be created on the server, never by signing up |
+| Installable app with an offline page and launch screen | |
+
+### Architecture
+
+```mermaid
+flowchart LR
+  user["Driver<br/>browser or installed app"]
+
+  subgraph vercel["Vercel"]
+    web["Next.js website<br/>React · TypeScript · Leaflet"]
+    proxy["Proxy<br/>adds a secret key"]
+  end
+
+  subgraph render["Render · Docker"]
+    api["ASP.NET Core API<br/>Identity · EF Core · rate limits"]
+  end
+
+  subgraph supabase["Supabase"]
+    db[("PostgreSQL")]
+    files[("Private photo storage")]
+  end
+
+  subgraph outside["Outside services"]
+    mail["Brevo<br/>email"]
+    route["Valhalla<br/>routes"]
+    weather["Open-Meteo<br/>weather"]
+    places["Photon<br/>place search"]
+    photos["Wikimedia<br/>place photos"]
+  end
+
+  tiles["OpenStreetMap<br/>map tiles"]
+
+  user -->|pages| web
+  user -->|/api requests and login cookie| proxy
+  proxy -->|key and visitor address| api
+  api --> db
+  api --> files
+  api --> mail
+  api --> route
+  api --> weather
+  api --> places
+  api --> photos
+  user -.->|map pictures| tiles
+```
+
+The browser only ever talks to the website's own address. The website passes API requests on with a secret key, and the API refuses anything without it. That keeps the login cookie first-party and stops anyone from going around the website.
+
+### How a report moves
+
+```mermaid
+flowchart LR
+  A["Submitted"] --> B["Under review"]
+  A --> C["Further inspection"]
+  B <--> C
+  A --> D["Verified"]
+  B --> D
+  C --> D
+  D --> E["Work in progress"]
+  E --> F["Resolved"]
+  D --> F
+  F -.->|road breaks again| D
+  A --> G["Rejected"]
+  B --> G
+  C --> G
+  G -.->|second look| B
+```
+
+A report is never shown as fact until a reviewer verifies it, and FOVE never claims that a road is safe. It only says when no hazards have been reported.
+
+### Engineering highlights
+
+- **Secure sessions:** HttpOnly cookies from ASP.NET Core Identity instead of tokens kept in the browser. Every session is checked against the database again every minute.
+- **Server-side authorization:** every endpoint needs a signed-in user unless it is marked public, and a test fails if a new public endpoint appears.
+- **Careful with secrets:** email verification and reset codes are stored only as keyed hashes. Secrets live in configuration, never in code.
+- **Security audit:** I reviewed the code for broken access control, missing checks, exposed keys and injection, ranked the findings and fixed them, most serious first.
+- **Photos:** hidden location data is removed from every photo, which is resized on the phone and kept in private storage.
+- **Reliable on free hosting:** the app wakes the sleeping API early, keeps asking while it starts and shows a clear message instead of an error.
+- **Tested:** 165 automated API tests run against real endpoints with xUnit.
+
+---
+
+## More projects
+
+### FootballSim: football competition management and simulation
+
+**Next.js 16 · React · TypeScript · ASP.NET Core 10 · PostgreSQL**
+
+A deployed platform for running competitions: creating tournaments, generating fixtures, simulating matches and calculating standings.
+
+- Competition creation, team entry and fixture generation
+- Match simulation and league tables
+- Token-based authentication, email verification and HttpOnly sessions
+- Admin dashboard and user management protected by roles
+- PostgreSQL with Entity Framework Core on Supabase
+- Responsive interface, branded loading states and an installable app
+
+**Architecture:** Next.js on Vercel → ASP.NET Core API on Render → Supabase PostgreSQL. Champions League-style scheduling is still being refined.
+
+[Live app](https://king-footballsimulator.vercel.app) · [Repositories](https://github.com/King-web-cell-05?tab=repositories)
+
+---
+
+### Employee Management System
+
+**React · Vite · Tailwind CSS · React Router**
+
+A dashboard for everyday HR work, with separate views for administrators and employees: employee records, attendance, leave requests, payroll and payslips, profiles and settings.
+
+[Repository](https://github.com/King-web-cell-05/fullstack-ems)
+
+---
+
+### Client and product websites
+
+| Project | What it is | Link |
+|---|---|---|
+| **House of 2Talk** | Grooming, events and entertainment brand with appointment booking and WhatsApp contact | [Live site](https://house-of-2talk-entertainment.vercel.app/) |
+| **BrandLift Technologies** | Digital agency website with reusable components, animation and clear calls to action | [Live site](https://brandlift-technologies.vercel.app/) |
+| **RealEstate** | Property browsing with listing and detail views | [Live site](https://realestate-alpha-eight.vercel.app/) |
+| **Portfolio** | My selected work, skills, experience and contact details | [Live site](https://kingsleydada-portfolio.vercel.app/) |
+
+### Other builds
+
+- **YCT Connect+** (Next.js, ASP.NET Core, EF Core, SQL Server): a student platform with registration, sign-in and checks for school email addresses.
+- **Chess** (C#, .NET, WPF): a desktop chess game exploring object-oriented design, board state and move rules.
+
+---
+
+## Toolbox
+
+**Languages**
+
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
-### Frontend & UI
+**Frontend**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white)
 ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-### Backend, APIs & Databases
-
+**Backend and data**
 
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-2367A8?style=for-the-badge)
-![Entity Framework Core](https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
-### Tools & Deployment
+**Tools and hosting**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 
 ---
 
-## 🚀 Featured Projects
-
-### ⚽ FootballSim — Football Competition Management & Simulation
-
-**Full-stack application · Next.js 16 · React · TypeScript · ASP.NET Core 10 · PostgreSQL**
-
-A deployed football competition platform that brings together tournament management, backend simulation, standings, and account-based administration.
-
-**What I've built:**
-- Competition creation and user-owned competition management.
-- Team participation and fixture generation.
-- Match simulation and league standings calculations.
-- JWT authentication, email verification, and secure HttpOnly browser sessions.
-- Role-protected administrative dashboard and user-management APIs.
-- PostgreSQL persistence with Entity Framework Core and Supabase.
-- Responsive frontend, branded loading states, and PWA configuration.
-
-**Architecture:** Next.js frontend on Vercel → ASP.NET Core API on Render → Supabase PostgreSQL.
-
-**Engineering focus:** Scheduling logic, API architecture, authorization, production deployment, and reliable handling of slow backend startup.
-
-**Status:** Deployed and actively developed; advanced Champions League-style scheduling continues to be refined.
-
-**[🌐 Live FootballSim](https://king-footballsimulator.vercel.app)** · [GitHub profile / project repositories](https://github.com/King-web-cell-05?tab=repositories)
-
----
-
-### 💼 Employee Management System (EMS)
-
-**React · Vite · Tailwind CSS · React Router · JavaScript**
-
-A dashboard-driven employee management platform designed around practical HR workflows and separate administrator and employee experiences.
-
-**Highlights:** Employee administration, attendance tracking, leave requests, payroll and payslip views, employee profiles, role-specific interfaces, settings, and responsive layouts.
-
-**[📂 Repository](https://github.com/King-web-cell-05/fullstack-ems)**
-
----
-
-### 💈 House of 2Talk — Grooming, Services & Entertainment
-
-A branded website combining grooming services with entertainment, events, and content offerings.
-
-**Highlights:** Service discovery, appointment booking, responsive user journeys, WhatsApp-based communication, interactive sections, and a cohesive visual identity.
-
-**[🌐 Live Website](https://house-of-2talk-entertainment.vercel.app/)**
-
----
-
-### 🌐 BrandLift Technologies — Digital Agency Website
-
-A professional agency presence designed to communicate services and showcase digital solutions.
-
-**Highlights:** Responsive page design, reusable components, animation, service presentation, and clear conversion-focused navigation.
-
-**[🌐 Live Website](https://brandlift-technologies.vercel.app/)**
-
----
-
-### 🏠 RealEstate — Property Discovery Interface
-
-A responsive property-browsing experience with listing views and a clean discovery interface.
-
-**Highlights:** Property presentation, detailed property views, intuitive navigation, and reusable frontend components.
-
-**[🌐 Live Website](https://realestate-alpha-eight.vercel.app/)**
-
----
-
-### 🏫 YCT Connect+ — Student Platform
-
-**Next.js · React · ASP.NET Core · Entity Framework Core · SQL Server**
-
-An academic platform project exploring student-centered digital services and authenticated access.
-
-**Highlights:** Student registration and login architecture, institution-specific email validation, academic information workflows, and database-backed API development.
-
----
-
-### ♟️ Chess Game — Desktop Application
-
-**C# · .NET · Windows Presentation Foundation (WPF)**
-
-A desktop chess application exploring object-oriented game design, board state, move handling, and a native Windows interface.
-
----
-
-### 🌐 Personal Developer Portfolio
-
-My personal portfolio bringing together selected work, technical skills, experience, and contact information in a responsive interface.
-
-**[🌐 View Portfolio](https://kingsleydada-portfolio.vercel.app/)**
-
----
-
-## 🧠 Engineering Focus
-
-My development work combines three disciplines:
-
-| Discipline | What I Focus On |
-|---|---|
-| **Frontend engineering** | Component architecture, responsive design, accessibility, and interaction quality |
-| **Backend engineering** | REST APIs, authentication, domain logic, validation, and maintainability |
-| **Data & deployment** | Relational databases, migrations, environment configuration, and cloud hosting |
-
-### How I approach a project
+## How I work
 
 ```mermaid
 flowchart LR
-  A[Understand the problem] --> B[Design the experience]
-  B --> C[Model the data]
-  C --> D[Build the API]
-  D --> E[Connect the frontend]
-  E --> F[Test and deploy]
-  F --> G[Monitor and improve]
+  A["Understand<br/>the problem"] --> B["Design<br/>the experience"]
+  B --> C["Model<br/>the data"]
+  C --> D["Build and secure<br/>the API"]
+  D --> E["Connect<br/>the interface"]
+  E --> F["Test<br/>and deploy"]
+  F --> G["Watch<br/>and improve"]
 ```
 
-### Areas I'm actively developing
+| Discipline | What I focus on |
+|---|---|
+| **Frontend** | Component structure, responsive design, accessibility, smooth interactions |
+| **Backend** | REST APIs, authentication, authorization, business rules, validation |
+| **Data and delivery** | Relational design, safe migrations, configuration, cloud hosting |
+| **Quality** | Automated tests, security reviews, clear error messages, honest data |
 
-- Advanced ASP.NET Core and C# backend patterns.
-- TypeScript and scalable Next.js application architecture.
-- PostgreSQL query design and Entity Framework Core.
-- API security, authorization, and session management.
-- Scheduling algorithms and simulation engines.
-- Testing, observability, and production reliability.
+**Currently going deeper into:** advanced ASP.NET Core patterns, large Next.js applications, PostgreSQL performance, API security, scheduling algorithms and production monitoring.
 
 ---
 
-## 📊 GitHub Activity
+## GitHub activity
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=King-web-cell-05&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub profile statistics" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=King-web-cell-05&layout=compact&theme=github_dark&hide_border=true" alt="Most-used public repository languages" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=King-web-cell-05&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages in public repositories" height="165" />
 
 <img src="https://streak-stats.demolab.com?user=King-web-cell-05&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 
-</div>
+<sub>These cards come from outside services and may sometimes not load. They count public repositories only.</sub>
 
-> GitHub widgets are provided by third-party services and may occasionally be unavailable. Language statistics reflect public repository data, not a complete measure of expertise.
+</div>
 
 ---
 
-## 🤝 Let's Connect
+## Let's build something
 
-I'm interested in collaborating on meaningful projects involving modern web applications, backend systems, and developer-focused products.
+I'm open to working on meaningful products: modern web apps, backend systems and tools for developers.
 
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-BAF56A?style=for-the-badge&logo=vercel&logoColor=111111)](https://kingsleydada-portfolio.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kingsleydada159@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dada-kingsley-a0858637a)
+[![Email](https://img.shields.io/badge/Email-Say_hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kingsleydada159@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dada-kingsley-a0858637a)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/King-web-cell-05)
 
-**DADA KINGSLEY OLUWASANMI**
+**Dada Kingsley Oluwasanmi**
 
 *Design thoughtfully. Engineer reliably. Keep improving.*
 
